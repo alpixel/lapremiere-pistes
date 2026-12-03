@@ -1,4 +1,4 @@
-# La Première : pistes graphiques (provisoire)
+# La Première : maquette du site (piste C « Trois portes »)
 
-Pistes graphiques pour le site de La Première (Le Mans). Pages statiques, non indexées (`noindex`).
-Contenus entre crochets = emplacements. Monogramme reconstruit à partir des planches du graphiste, en attendant le vectoriel.
+Maquette statique de travail, non indexée. Pages : accueil, Théâtre, Espace bien-être, Hébergement, Agenda, charte web.
+Les anciennes adresses des pistes (`a/`, `b/`, `c/`) renvoient vers l'accueil.

@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charte web | La Première</title>
+  <meta name="robots" content="noindex">
+  <link rel="preload" href="assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/charte.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <a class="logo" href="index.html" aria-label="La Première, accueil">
+      <!-- Monogramme officiel, encrage 1. Sur une page de pôle, seule la forme du pôle prend sa couleur. -->
+      <svg viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>
+      <span>La Première</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="theatre.html">Théâtre</a></li>
+        <li><a href="bien-etre.html"><span class="l-opt">Espace </span>bien-être</a></li>
+        <li><a href="hebergement.html">Hébergement</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--blanc" href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a>
+  </header>
+
+  <main id="contenu">
+    <div class="agenda__tete">
+      <h1 class="titre">Charte web</h1>
+      <p>Planche de référence du site, sur le système réel. Version du 3&nbsp;décembre 2026. Pour l'intégration&nbsp;: <code>CHARTE.md</code>.</p>
+    </div>
+
+    <section class="section" id="principes" aria-labelledby="t-principes">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-principes">Principes</h2>
+        <p class="meta">Trois pôles de même rang, un projet commun</p>
+      </div>
+      <ul class="faits">
+        <li>Trois pôles de même surface, de même corps</li>
+        <li>Ce qui est commun est noir et blanc</li>
+        <li>La couleur appartient à un pôle</li>
+        <li>Aucun numéro, aucun rang</li>
+        <li>Un verbe d'action par pôle</li>
+      </ul>
+    </section>
+
+    <section class="section" id="couleurs" aria-labelledby="t-couleurs">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-couleurs">Couleurs</h2>
+        <p class="meta">Palette de Tristan Albert, charte p. 7</p>
+      </div>
+      <ul class="nuancier">
+        <li style="background:var(--rose)"><strong>Rose</strong><code>--rose</code> #F12F6B<span>Théâtre</span></li>
+        <li style="background:var(--bleu)"><strong>Bleu</strong><code>--bleu</code> #159BB8<span>Espace bien-être</span></li>
+        <li style="background:var(--vert)"><strong>Vert</strong><code>--vert</code> #78C943<span>Hébergement</span></li>
+        <li style="background:var(--noir);color:var(--blanc)"><strong>Noir</strong><code>--noir</code> #000<span>Structure</span></li>
+        <li class="nuancier__blanc"><strong>Blanc</strong><code>--blanc</code> #FFF<span>Structure</span></li>
+      </ul>
+      <h3 class="inter">Couples de texte permis, rapports WCAG mesurés</h3>
+      <ul class="couples">
+        <li class="couple" data-couple="5.36" style="color:var(--noir);background:var(--rose)"><strong>Noir sur rose</strong><span>5,36</span><span>aplat Théâtre</span></li>
+        <li class="couple" data-couple="6.41" style="color:var(--noir);background:var(--bleu)"><strong>Noir sur bleu</strong><span>6,41</span><span>aplat Espace bien-être</span></li>
+        <li class="couple" data-couple="10.23" style="color:var(--noir);background:var(--vert)"><strong>Noir sur vert</strong><span>10,23</span><span>aplat Hébergement</span></li>
+        <li class="couple" data-couple="21" style="color:var(--noir);background:var(--blanc)"><strong>Noir sur blanc</strong><span>21</span><span>texte courant</span></li>
+        <li class="couple" data-couple="21" style="color:var(--blanc);background:var(--noir)"><strong>Blanc sur noir</strong><span>21</span><span>en-tête, pied, étiquettes</span></li>
+      </ul>
+      <h3 class="inter">Plis du rideau, hors palette, à valider</h3>
+      <ul class="couples">
+        <li class="couple" data-couple="6.95" style="color:var(--noir);background:var(--pli-clair)"><strong>Pli clair</strong><span>6,95</span><span>rose + 24&nbsp;% de blanc</span></li>
+        <li class="couple" data-couple="5.09" style="color:var(--noir);background:var(--pli-ombre)"><strong>Demi-ton</strong><span>5,09</span><span>déduit</span></li>
+        <li class="couple" data-couple="4.81" style="color:var(--noir);background:var(--pli-sombre)"><strong>Pli sombre</strong><span>4,81</span><span>rose + 6&nbsp;% de noir</span></li>
+      </ul>
+      <p class="gabarit">Aucun texte n'est posé sur les plis&nbsp;: le rapport au noir est mesuré par précaution. Blanc sur rose (3,92), sur bleu (3,27) et sur vert (2,05)&nbsp;: interdits pour le texte.</p>
+    </section>
+
+    <section class="section" id="typographie" aria-labelledby="t-typographie">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-typographie">Typographie</h2>
+        <p class="meta">Montserrat seule, repli Arial</p>
+      </div>
+      <div class="specimens">
+        <div class="specimen"><p class="porte__nom gros" style="font-size:clamp(32px,5vw,56px);min-height:0">Hébergement</p><p class="spec">Nom de pôle&nbsp;: 900, capitales, interligne 1, interlettrage 0. Corps calé sur la largeur de la porte.</p></div>
+        <div class="specimen"><p class="titre">Le lieu</p><p class="spec">Titre de bloc&nbsp;: 900, capitales, interligne 1, de 28 à 72&nbsp;px (6&nbsp;vw).</p></div>
+        <div class="specimen"><p class="porte__accroche" style="margin:0">Partager la culture</p><p class="spec">Accroche&nbsp;: 800, interligne 1,15, de 18 à 28&nbsp;px en porte, de 22 à 40&nbsp;px en héros.</p></div>
+        <div class="specimen"><p class="chapo">La Première est un lieu de rencontres, de découvertes et d'expériences.</p><p class="spec">Chapô&nbsp;: 600, interligne 1,25, de 20 à 30&nbsp;px.</p></div>
+        <div class="specimen"><p>Un espace ouvert où la culture se partage, où l'on prend soin de soi et où l'on trouve le plaisir de se retrouver.</p><p class="spec">Texte courant&nbsp;: 500, 17&nbsp;px, interligne 1,5.</p></div>
+        <div class="specimen"><p class="meta">Les prochains rendez-vous</p><p class="spec">Mention&nbsp;: 700, capitales, 14&nbsp;px, interlettrage 0,08&nbsp;em.</p></div>
+      </div>
+      <p class="gabarit">Aucune variante stylistique OpenType&nbsp;: ces glyphes sont absents du fichier de police.</p>
+    </section>
+
+    <section class="section" id="espacements" aria-labelledby="t-espacements">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-espacements">Espacements</h2>
+        <p class="meta">Pas, filets, marges</p>
+      </div>
+      <ul class="echelle">
+        <li><span style="width:var(--s1)"></span><code>--s1</code> 8&nbsp;px</li>
+        <li><span style="width:var(--s2)"></span><code>--s2</code> 16&nbsp;px</li>
+        <li><span style="width:var(--s3)"></span><code>--s3</code> 24&nbsp;px</li>
+        <li><span style="width:var(--s4)"></span><code>--s4</code> 40&nbsp;px</li>
+        <li><span style="width:var(--s5)"></span><code>--s5</code> 64&nbsp;px</li>
+        <li><span style="width:var(--s6)"></span><code>--s6</code> 112&nbsp;px</li>
+      </ul>
+      <ul class="regles">
+        <li>Filet <code>--filet</code>&nbsp;: 4&nbsp;px, noir ou blanc. Filet fin <code>--filet-fin</code>&nbsp;: 2&nbsp;px.</li>
+        <li>Marge de page <code>--marge</code>&nbsp;: de 20 à 56&nbsp;px (4&nbsp;vw).</li>
+        <li>Sous 800&nbsp;px&nbsp;: <code>--s5</code> vaut 40&nbsp;px, <code>--s6</code> 72&nbsp;px, l'en-tête passe de 64 à 100&nbsp;px.</li>
+        <li>Angles droits partout, aucune ombre, aucun dégradé.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="monogramme" aria-labelledby="t-monogramme">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-monogramme">Monogramme</h2>
+        <p class="meta">Fichiers officiels, jamais redessinés</p>
+      </div>
+      <div class="planche-mono">
+        <figure class="planche-mono__noir"><svg class="mono-40" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg><figcaption>Encrage 1, jusqu'à 64&nbsp;px de haut&nbsp;: en-tête, étiquettes, favicon.</figcaption></figure>
+        <figure><svg class="mono-160" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg><figcaption>Encrage 2, à partir de 100&nbsp;px&nbsp;: portes, héros, pied.</figcaption></figure>
+        <figure><svg class="mono-160 m-bleu" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg><figcaption>Une activité&nbsp;: une seule forme colorée, sur blanc ou sur noir.</figcaption></figure>
+        <figure class="planche-mono__aplat sur-vert" style="background:var(--vert)"><svg class="mono-160" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg><figcaption>Sur l'aplat du pôle&nbsp;: sa forme en blanc, les deux autres en noir.</figcaption></figure>
+      </div>
+      <ul class="regles">
+        <li>Formes&nbsp;: le «&nbsp;1&nbsp;» pour le théâtre, la panse du «&nbsp;P&nbsp;» pour le bien-être, le pied pour l'hébergement.</li>
+        <li>Tracés de <code>3.Activités</code> (Tristan Albert), formes déjà séparées par lui. Seuls le cadrage et le remplissage changent.</li>
+        <li>Zone de protection&nbsp;: un «&nbsp;P&nbsp;» tout autour du logotype, soit 4,4&nbsp;% de sa largeur.</li>
+        <li>Interdits&nbsp;: déformer, redessiner, colorer deux formes, employer une teinte hors palette, l'encrage 3.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="poles" aria-labelledby="t-poles">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-poles">Trois pôles</h2>
+        <p class="meta">Même gabarit, une dominante chacun</p>
+      </div>
+      <div class="volets">
+        <article class="fiche" data-pole="rose">
+          <h3 class="fiche__nom">Théâtre</h3>
+          <section class="heros heros--rideau heros--mini" data-pole="rose" aria-label="Théâtre">
+            <div class="heros__in sur-rose">
+              <p class="heros__nom gros" style="--em:5.03">Théâtre</p>
+              <div class="heros__texte">
+                <p class="heros__accroche">Partager la culture</p>
+                <p class="heros__phrase">Une salle modulable pour les spectacles, les ateliers et les séminaires d'entreprise.</p>
+                <div class="heros__actions">
+                  <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
+                  <a class="btn btn--creux" href="#">Programme</a>
+                </div>
+              </div>
+              <svg class="heros__mono" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            </div>
+          </section>
+          <dl class="fiche__faits">
+            <div><dt>Dominante</dt><dd><span class="puce" style="background:var(--rose)"></span><code>--rose</code> #F12F6B</dd></div>
+            <div><dt>Texte sur l'aplat</dt><dd>noir, rapport 5,36</dd></div>
+            <div><dt>Forme</dt><dd>le «&nbsp;1&nbsp;»</dd></div>
+            <div><dt>Accroche</dt><dd>Partager la culture</dd></div>
+            <div><dt>Action</dt><dd>Réserver, vers la billetterie Lagrange</dd></div>
+            <div><dt>Suite</dt><dd>Programme</dd></div>
+          </dl>
+          <div class="fiche__signes">
+            <svg class="fiche__mono m-rose" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            <div class="etats">
+              <span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span>
+              <span class="btn">Réserver</span>
+            </div>
+          </div>
+        </article>
+        <article class="fiche" data-pole="bleu">
+          <h3 class="fiche__nom">Espace bien-être</h3>
+          <section class="heros heros--mini" data-pole="bleu" aria-label="Espace bien-être">
+            <div class="heros__in sur-bleu">
+              <p class="heros__nom gros" style="--em:10.37">Espace bien-être</p>
+              <div class="heros__texte">
+                <p class="heros__accroche">Prendre soin de soi</p>
+                <p class="heros__phrase">Kinésiologie, sophrologie, coaching professionnel, shiatsu, hypnothérapie&nbsp;: cinq cabinets et une salle d'attente indépendante.</p>
+                <div class="heros__actions">
+                  <a class="btn" href="#coeur">Prendre rendez-vous</a>
+                  <a class="btn btn--creux" href="#">Pratiques</a>
+                </div>
+              </div>
+              <svg class="heros__mono" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            </div>
+          </section>
+          <dl class="fiche__faits">
+            <div><dt>Dominante</dt><dd><span class="puce" style="background:var(--bleu)"></span><code>--bleu</code> #159BB8</dd></div>
+            <div><dt>Texte sur l'aplat</dt><dd>noir, rapport 6,41</dd></div>
+            <div><dt>Forme</dt><dd>la panse du «&nbsp;P&nbsp;»</dd></div>
+            <div><dt>Accroche</dt><dd>Prendre soin de soi</dd></div>
+            <div><dt>Action</dt><dd>Prendre rendez-vous, vers la liste des praticiens, puis le site de chacun</dd></div>
+            <div><dt>Suite</dt><dd>Pratiques</dd></div>
+          </dl>
+          <div class="fiche__signes">
+            <svg class="fiche__mono m-bleu" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            <div class="etats">
+              <span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span>
+              <span class="btn">Prendre rendez-vous</span>
+            </div>
+          </div>
+        </article>
+        <article class="fiche" data-pole="vert">
+          <h3 class="fiche__nom">Hébergement</h3>
+          <section class="heros heros--mini" data-pole="vert" aria-label="Hébergement">
+            <div class="heros__in sur-vert">
+              <p class="heros__nom gros" style="--em:8.28">Hébergement</p>
+              <div class="heros__texte">
+                <p class="heros__accroche">Rester sur place</p>
+                <p class="heros__phrase">Un logement meublé de 80&nbsp;m² avec trois chambres, à louer en entier ou à la chambre.</p>
+                <div class="heros__actions">
+                  <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
+                  <a class="btn btn--creux" href="#">Logement</a>
+                </div>
+              </div>
+              <svg class="heros__mono" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            </div>
+          </section>
+          <dl class="fiche__faits">
+            <div><dt>Dominante</dt><dd><span class="puce" style="background:var(--vert)"></span><code>--vert</code> #78C943</dd></div>
+            <div><dt>Texte sur l'aplat</dt><dd>noir, rapport 10,23</dd></div>
+            <div><dt>Forme</dt><dd>le pied</dd></div>
+            <div><dt>Accroche</dt><dd>Rester sur place</dd></div>
+            <div><dt>Action</dt><dd>Séjourner, vers la plateforme de location</dd></div>
+            <div><dt>Suite</dt><dd>Logement</dd></div>
+          </dl>
+          <div class="fiche__signes">
+            <svg class="fiche__mono m-vert" viewBox="-0.1 8.1 157.8 171.4" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+            <div class="etats">
+              <span class="etiquette"><svg class="mono m-vert" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Hébergement</span>
+              <span class="btn">Séjourner</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="composants" aria-labelledby="t-composants">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-composants">Composants</h2>
+        <p class="meta">États au repos, au survol, au focus</p>
+      </div>
+      <h3 class="inter">Porte de l'accueil</h3>
+      <div class="trio">
+        <article class="porte porte--rose sur-rose">
+          <h4 class="porte__nom gros"><a href="theatre.html">Théâtre</a></h4>
+          <p class="porte__accroche">Partager la culture</p>
+          <p class="porte__phrase">Une salle modulable pour les spectacles, les ateliers et les séminaires d'entreprise.</p>
+          <div class="porte__actions">
+            <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
+            <a class="lien" href="agenda.html?pole=theatre">Programme</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+        <article class="porte porte--bleu sur-bleu est-focus">
+          <h4 class="porte__nom gros"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></h4>
+          <p class="porte__accroche">Prendre soin de soi</p>
+          <p class="porte__phrase">Kinésiologie, sophrologie, coaching professionnel, shiatsu, hypnothérapie&nbsp;: cinq cabinets et une salle d'attente indépendante.</p>
+          <div class="porte__actions">
+            <a class="btn" href="bien-etre.html#coeur">Prendre rendez-vous</a>
+            <a class="lien" href="bien-etre.html">Pratiques</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+        <article class="porte porte--vert sur-vert">
+          <h4 class="porte__nom gros"><a href="hebergement.html">Hébergement</a></h4>
+          <p class="porte__accroche">Rester sur place</p>
+          <p class="porte__phrase">Un logement meublé de 80&nbsp;m² avec trois chambres, à louer en entier ou à la chambre.</p>
+          <div class="porte__actions">
+            <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
+            <a class="lien" href="hebergement.html">Logement</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+      </div>
+      <p class="gabarit">Trois tiers stricts, la porte visée passe à 40&nbsp;%. Toute la porte mène au pôle&nbsp;; ici, le focus clavier. Sous 900&nbsp;px&nbsp;: trois tiroirs égaux, nom sur une ligne, sans phrase ni action secondaire.</p>
+      <h3 class="inter">Boutons et lien&nbsp;: repos, survol, focus</h3>
+      <div class="etats">
+        <span class="btn">Réserver</span><span class="btn est-survol">Réserver</span><span class="btn est-focus">Réserver</span>
+        <span class="btn btn--creux">S'inscrire</span><span class="btn btn--creux est-survol">S'inscrire</span>
+        <span class="lien">Programme</span><span class="lien est-survol">Programme</span>
+      </div>
+      <div class="etats etats--noir">
+        <span class="btn btn--blanc">Billetterie</span><span class="btn btn--blanc est-survol">Billetterie</span>
+        <span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span><span class="etiquette"><svg class="mono m-vert" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Hébergement</span><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span>
+      </div>
+      <h3 class="inter">Ligne de rendez-vous et filtre</h3>
+      <div class="etats">
+        <span class="filtre"><label><span class="est-choisi">Tout</span></label><label><span><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span></label></span>
+      </div>
+      <ol class="rdvs">
+        <li class="rdv" data-pole="theatre">
+          <p class="meta">[Date]</p>
+          <div>
+            <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Spectacle</span></p>
+            <h4 class="rdv__titre">[Titre]</h4>
+          </div>
+          <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
+        </li>
+        <li class="rdv" data-pole="lieu">
+          <p class="meta">[Date]</p>
+          <div>
+            <p class="rdv__marque"><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span><span class="rdv__type">Portes ouvertes</span></p>
+            <h4 class="rdv__titre">[Titre]</h4>
+          </div>
+          <a class="btn btn--creux" href="#"><!-- page du rendez-vous à créer -->Détails<span class="sr"> [Titre], portes ouvertes</span></a>
+        </li>
+      </ol>
+      <ul class="regles">
+        <li>Cibles&nbsp;: 44&nbsp;px au moins. Boutons de 48&nbsp;px, 44&nbsp;px dans une porte.</li>
+        <li>Focus&nbsp;: contour noir de 4&nbsp;px, liseré blanc de 3&nbsp;px.</li>
+        <li>Onglet courant&nbsp;: mot blanc, soulignement de 4&nbsp;px à la couleur du pôle. Aucun onglet courant sur l'accueil.</li>
+        <li>Le pôle se lit trois fois&nbsp;: le mot, la forme du monogramme, la lisière de couleur.</li>
+        <li>Sans JavaScript&nbsp;: tout fonctionne, filtre de l'agenda compris.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="gabarits" aria-labelledby="t-gabarits">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-gabarits">Gabarits</h2>
+        <p class="meta">Quatre pages types</p>
+      </div>
+      <div class="defile"><table class="table">
+        <thead><tr><th scope="col">Gabarit</th><th scope="col">Blocs, dans l'ordre</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Accueil</th><td>Promesse sur blanc, trois portes égales, trois rendez-vous, le lieu, louer et adhérer.</td></tr>
+          <tr><th scope="row">Page de pôle</th><td>Héros sur aplat, l'essentiel, le cœur du pôle, rendez-vous (absent sans date), professionnels, les deux autres portes.</td></tr>
+          <tr><th scope="row">Agenda</th><td>Titre, filtre, liste chronologique unique. Les rendez-vous de tout le lieu restent dans chaque filtre.</td></tr>
+          <tr><th scope="row">Formulaire</th><td>Dans le bloc «&nbsp;Professionnels&nbsp;» du pôle, champs du cahier des charges, une colonne.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="section" id="longueurs" aria-labelledby="t-longueurs">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-longueurs">Longueurs</h2>
+        <p class="meta">Ce que «&nbsp;succinct&nbsp;» veut dire</p>
+      </div>
+      <div class="defile"><table class="table">
+        <thead><tr><th scope="col">Élément</th><th scope="col">Maximum</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Titre de bloc</th><td>4 mots, 1 ligne à 390&nbsp;px</td></tr>
+          <tr><th scope="row">Promesse de l'accueil</th><td>2 lignes à 390&nbsp;px</td></tr>
+          <tr><th scope="row">Nom de pôle</th><td>2 lignes, un mot par ligne&nbsp;; 1 ligne sous 900&nbsp;px</td></tr>
+          <tr><th scope="row">Accroche de pôle</th><td>6 mots, 1 ligne à 390&nbsp;px</td></tr>
+          <tr><th scope="row">Phrase de porte</th><td>20 mots</td></tr>
+          <tr><th scope="row">Paragraphe</th><td>40 mots</td></tr>
+          <tr><th scope="row">Bouton</th><td>2 mots, 19 caractères</td></tr>
+          <tr><th scope="row">Liste de faits</th><td>5 éléments de 8 mots</td></tr>
+          <tr><th scope="row">Premier écran</th><td>90 mots à 1440&nbsp;px, 50 à 390&nbsp;px</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="regles">
+        <li>Espace insécable avant <span class="nb">:&nbsp;;&nbsp;!&nbsp;?</span> et dans «&nbsp;80&nbsp;m²&nbsp;», «&nbsp;25&nbsp;€&nbsp;».</li>
+        <li>«&nbsp;Réserver&nbsp;» ne désigne que la billetterie. Bien-être&nbsp;: «&nbsp;Prendre rendez-vous&nbsp;». Hébergement&nbsp;: «&nbsp;Séjourner&nbsp;».</li>
+        <li>Nom public&nbsp;: «&nbsp;La Première&nbsp;». «&nbsp;Acte Premier&nbsp;» pour l'adhésion et les mentions.</li>
+        <li>Contenu manquant&nbsp;: <span class="nb">[Titre]</span>, <span class="nb">[Date]</span>, <span class="nb">[Pratique]</span>, <span class="nb">[Nom du praticien]</span>. Rien n'est inventé.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="mouvement" aria-labelledby="t-mouvement">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-mouvement">Mouvement</h2>
+        <p class="meta">Ce qui bouge, et rien d'autre</p>
+      </div>
+      <ul class="regles">
+        <li>Porte visée&nbsp;: de 33 à 40&nbsp;% en 0,9&nbsp;s, ressort <code>--elastique</code>. Le nom grandit avec elle.</li>
+        <li>Boutons&nbsp;: inversion noir et blanc en 0,2&nbsp;s.</li>
+        <li>Rideau&nbsp;: page Théâtre seulement, une fois par session, 1,1&nbsp;s. L'en-tête n'est jamais couvert.</li>
+        <li>Mouvement réduit ou sans JavaScript&nbsp;: état final immédiat, rien de caché.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="accessibilite" aria-labelledby="t-accessibilite">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-accessibilite">Accessibilité</h2>
+        <p class="meta">Mesurée par script</p>
+      </div>
+      <ul class="regles">
+        <li>Contraste du texte&nbsp;: 5,36 au minimum (noir sur rose).</li>
+        <li>Jamais la couleur seule&nbsp;: toujours un mot et une forme avec elle.</li>
+        <li>Ordre de tabulation&nbsp;: évitement, logo, quatre onglets, Billetterie, puis le contenu.</li>
+        <li>Monogrammes décoratifs masqués aux lecteurs d'écran, liens identiques distingués par un texte caché.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="interdits" aria-labelledby="t-interdits">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-interdits">Interdits</h2>
+        <p class="meta">Sans exception</p>
+      </div>
+      <ul class="regles">
+        <li>Numéroter les pôles, les praticiens ou une liste.</li>
+        <li>Texte blanc sur une couleur. Texte de couleur sur blanc.</li>
+        <li>Teinte hors palette sans l'accord de Tristan Albert.</li>
+        <li>«&nbsp;Réserver&nbsp;» ailleurs que vers la billetterie.</li>
+        <li>Une dominante sur une page commune (accueil, agenda).</li>
+        <li>Le rideau ailleurs que dans le héros du théâtre.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="integration" aria-labelledby="t-integration">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-integration">Intégration</h2>
+        <p class="meta">Next.js</p>
+      </div>
+      <ul class="regles">
+        <li>Une feuille, <code>assets/css/style.css</code>. Tokens en tête de <code>:root</code>.</li>
+        <li>Deux scripts&nbsp;: <code>ouverture.js</code> (bloquant, page Théâtre) et <code>agenda.js</code> (confort).</li>
+        <li>Monogrammes servis depuis le même domaine, appelés par <code>&lt;use&gt;</code>.</li>
+        <li>Détail et coûts&nbsp;: <code>CHARTE.md</code>.</li>
+      </ul>
+    </section>
+
+    <section class="section section--noir" id="valider" aria-labelledby="t-valider">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-valider">À valider</h2>
+        <p class="meta">Par le client ou par Tristan Albert</p>
+      </div>
+      <ul class="regles">
+        <li><strong>Accroches</strong> «&nbsp;Partager la culture&nbsp;» et «&nbsp;Prendre soin de soi&nbsp;»&nbsp;: propositions de l'agence, comme les trois phrases de porte et les verbes d'action. Client.</li>
+        <li><strong>Plis du rideau</strong>&nbsp;: trois teintes dérivées du rose, seules teintes hors palette. Tristan Albert.</li>
+        <li><strong>Monogramme sur aplat</strong>&nbsp;: forme du pôle en blanc, les deux autres en noir. Et les deux paliers d'encrage. Tristan Albert.</li>
+        <li><strong>Rose</strong>&nbsp;: le site emploie #F12F6B, la valeur dessinée. La charte p. 7 écrit #F43D5C&nbsp;: coquille à corriger. Tristan Albert.</li>
+        <li><strong>«&nbsp;Billetterie&nbsp;»</strong>&nbsp;: seul bouton de l'en-tête, seule asymétrie entre les pôles. Client.</li>
+        <li><strong>«&nbsp;Hébergement&nbsp;»</strong>&nbsp;: appellation de la charte, le cahier des charges dit «&nbsp;Hébergements locatifs&nbsp;». Client.</li>
+      </ul>
+    </section>
+  </main>
+
+    <footer class="pied">
+      <div>
+        <img class="pied__logo" src="assets/svg/logotype-horizontal-2-blanc.svg" width="414" height="188" loading="lazy" alt="La Première&nbsp;: théâtre, espace bien-être, hébergement">
+        <p>64 bd Jean-Jacques Rousseau<br>72100 Le Mans, quartier Pontlieue</p>
+        <p>Ouverture prévue en septembre 2027.</p>
+      </div>
+      <div>
+        <h2>Les activités</h2>
+        <ul>
+          <li><a href="theatre.html">Théâtre</a></li>
+          <li><a href="bien-etre.html">Espace bien-être</a></li>
+          <li><a href="hebergement.html">Hébergement</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pratique</h2>
+        <ul>
+          <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
+          <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
+          <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>
+          <li><a href="#"><!-- page à créer -->Contact</a></li>
+          <li><a href="#"><!-- page à créer -->Mentions légales</a></li>
+        </ul>
+      </div>
+      <p class="pied__mentions">La Première est un lieu porté par l'association Acte Premier. Identité visuelle&nbsp;: Tristan Albert.</p>
+    </footer>
+</body>
+</html>

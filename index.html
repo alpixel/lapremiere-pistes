@@ -1,51 +1,164 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:,">
-<title>La Première, pistes graphiques pour le site</title>
-<style>
-  :root{--rose:#F43D5C;--bleu:#159BB8;--vert:#78C943}
-  *{box-sizing:border-box}
-  body{margin:0;background:#fff;color:#111;font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  main{max-width:720px;margin:0 auto;padding:64px 24px 80px}
-  h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 20px;font-weight:700}
-  p{margin:0 0 16px}
-  .intro{color:#333;margin-bottom:40px}
-  ul{list-style:none;margin:0;padding:0}
-  li{border-left:8px solid var(--c);padding:2px 0 2px 18px;margin:0 0 32px}
-  li:nth-child(1){--c:var(--rose)} li:nth-child(2){--c:var(--bleu)} li:nth-child(3){--c:var(--vert)}
-  h2{font-size:22px;margin:0 0 4px}
-  li p{margin:0 0 8px}
-  a{color:#111;text-underline-offset:3px}
-  a:hover{background:#111;color:#fff;text-decoration:none}
-  a:focus-visible{outline:3px solid #111;outline-offset:2px}
-  .liens a{display:inline-block;padding:8px 0;margin-right:20px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Première, Le Mans&nbsp;: théâtre, espace bien-être, hébergement</title>
+  <meta name="description" content="La Première, un lieu à vivre et à partager au Mans, quartier Pontlieue&nbsp;: théâtre, espace bien-être, hébergement. Ouverture prévue en septembre 2027.">
+  <link rel="preload" href="assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<main>
-  <h1>La Première, pistes graphiques pour le site</h1>
-  <p class="intro">Trois pistes construites à partir de l'identité de Tristan Albert (monogramme, palette). Chacune montre l'accueil et la page de l'espace bien-être. Les textes entre crochets sont des emplacements et les polices des propositions. À ouvrir de préférence sur ordinateur.</p>
-  <ul>
-    <li>
-      <h2>A. Rideau</h2>
-      <p>Une salle noire éclairée par un projecteur. En défilant, le rideau se lève.</p>
-      <p class="liens"><a href="a/index.html">Accueil</a><a href="a/bien-etre.html">Espace bien-être</a></p>
-    </li>
-    <li>
-      <h2>B. Empreinte</h2>
-      <p>Un site qui ressemble à de l'imprimé : papier, encre, tampons.</p>
-      <p class="liens"><a href="b/index.html">Accueil</a><a href="b/bien-etre.html">Espace bien-être</a></p>
-    </li>
-    <li>
-      <h2>C. Trois portes</h2>
-      <p>Trois bandes de couleur, une par activité. Celle qu'on choisit prend tout l'écran.</p>
-      <p class="liens"><a href="c/index.html">Accueil</a><a href="c/bien-etre.html">Espace bien-être</a></p>
-    </li>
-  </ul>
-</main>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <a class="logo" href="index.html" aria-label="La Première, accueil">
+      <!-- Monogramme officiel, encrage 1. Sur une page de pôle, seule la forme du pôle prend sa couleur. -->
+      <svg viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>
+      <span>La Première</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="theatre.html">Théâtre</a></li>
+        <li><a href="bien-etre.html"><span class="l-opt">Espace </span>bien-être</a></li>
+        <li><a href="hebergement.html">Hébergement</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--blanc" href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a>
+  </header>
+
+  <main id="contenu">
+    <section class="seuil" aria-label="La Première&nbsp;: trois activités">
+      <div class="seuil__tete">
+        <h1>La Première, un lieu à vivre et à partager</h1>
+        <p>Le Mans, quartier Pontlieue. Ouverture prévue en septembre 2027.</p>
+      </div>
+      <div class="trio">
+        <article class="porte porte--rose sur-rose">
+          <h2 class="porte__nom gros"><a href="theatre.html">Théâtre</a></h2>
+          <p class="porte__accroche">Partager la culture</p>
+          <p class="porte__phrase">Une salle modulable pour les spectacles, les ateliers et les séminaires d'entreprise.</p>
+          <div class="porte__actions">
+            <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
+            <a class="lien" href="agenda.html?pole=theatre">Programme</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+        <article class="porte porte--bleu sur-bleu">
+          <h2 class="porte__nom gros"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></h2>
+          <p class="porte__accroche">Prendre soin de soi</p>
+          <p class="porte__phrase">Kinésiologie, sophrologie, coaching professionnel, shiatsu, hypnothérapie&nbsp;: cinq cabinets et une salle d'attente indépendante.</p>
+          <div class="porte__actions">
+            <a class="btn" href="bien-etre.html#coeur">Prendre rendez-vous</a>
+            <a class="lien" href="bien-etre.html">Pratiques</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+        <article class="porte porte--vert sur-vert">
+          <h2 class="porte__nom gros"><a href="hebergement.html">Hébergement</a></h2>
+          <p class="porte__accroche">Rester sur place</p>
+          <p class="porte__phrase">Un logement meublé de 80&nbsp;m² avec trois chambres, à louer en entier ou à la chambre.</p>
+          <div class="porte__actions">
+            <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
+            <a class="lien" href="hebergement.html">Logement</a>
+          </div>
+          <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="t-agenda">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-agenda">Agenda</h2>
+        <p class="meta">Les prochains rendez-vous</p>
+      </div>
+      <ol class="rdvs">
+        <li class="rdv" data-pole="theatre">
+          <p class="meta">[Date]</p>
+          <div>
+            <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Spectacle</span></p>
+            <h3 class="rdv__titre">[Titre]</h3>
+          </div>
+          <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
+        </li>
+        <li class="rdv" data-pole="bien-etre">
+          <p class="meta">[Date]</p>
+          <div>
+            <p class="rdv__marque"><span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span><span class="rdv__type">Atelier, [Pratique]</span></p>
+            <h3 class="rdv__titre">[Titre]</h3>
+          </div>
+          <a class="btn btn--creux" href="#"><!-- inscription à brancher -->S'inscrire<span class="sr"> [Titre], atelier de [Pratique], premier emplacement</span></a>
+        </li>
+        <li class="rdv" data-pole="lieu">
+          <p class="meta">[Date]</p>
+          <div>
+            <p class="rdv__marque"><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span><span class="rdv__type">Portes ouvertes</span></p>
+            <h3 class="rdv__titre">[Titre]</h3>
+          </div>
+          <a class="btn btn--creux" href="#"><!-- page du rendez-vous à créer -->Détails<span class="sr"> [Titre], portes ouvertes</span></a>
+        </li>
+      </ol>
+      <p class="gabarit">Emplacements de démonstration&nbsp;: aucun rendez-vous n'est encore annoncé.</p>
+      <p class="bloc__suite"><a class="btn" href="agenda.html">Tout l'agenda</a></p>
+    </section>
+
+    <section class="section section--noir" aria-labelledby="t-lieu">
+      <div class="bloc__tete">
+        <h2 class="titre" id="t-lieu">Le lieu</h2>
+        <p class="meta">64 bd Jean-Jacques Rousseau, Le Mans</p>
+      </div>
+      <p class="chapo">La Première est un lieu de rencontres, de découvertes et d'expériences. Un espace ouvert où la culture se partage, où l'on prend soin de soi et où l'on trouve le plaisir de se retrouver.</p>
+      <ul class="faits">
+        <li>Une salle de théâtre modulable</li>
+        <li>Cinq cabinets et une salle d'attente indépendante</li>
+        <li>Un logement meublé de 80&nbsp;m², trois chambres</li>
+        <li>Des bureaux, des garages, des espaces de résidence</li>
+        <li>Un espace commun&nbsp;: cuisine, cour et terrasse</li>
+      </ul>
+      <div class="duo">
+        <div class="entree">
+          <h3>Louer un espace</h3>
+          <p>Pour les professionnels et les associations&nbsp;: la salle, des bureaux, des cabinets, des garages, des espaces de résidence.</p>
+          <a class="btn btn--blanc" href="#"><!-- formulaire de demande à créer -->Demander</a>
+        </div>
+        <div class="entree">
+          <h3>Adhérer</h3>
+          <p>25&nbsp;€, à l'association Acte Premier&nbsp;: soutenir le lieu et profiter d'un tarif réduit selon les événements.</p>
+          <a class="btn btn--blanc" href="#"><!-- adhésion à brancher -->Adhérer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="pied">
+      <div>
+        <img class="pied__logo" src="assets/svg/logotype-horizontal-2-blanc.svg" width="414" height="188" loading="lazy" alt="La Première&nbsp;: théâtre, espace bien-être, hébergement">
+        <p>64 bd Jean-Jacques Rousseau<br>72100 Le Mans, quartier Pontlieue</p>
+        <p>Ouverture prévue en septembre 2027.</p>
+      </div>
+      <div>
+        <h2>Les activités</h2>
+        <ul>
+          <li><a href="theatre.html">Théâtre</a></li>
+          <li><a href="bien-etre.html">Espace bien-être</a></li>
+          <li><a href="hebergement.html">Hébergement</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pratique</h2>
+        <ul>
+          <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
+          <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
+          <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>
+          <li><a href="#"><!-- page à créer -->Contact</a></li>
+          <li><a href="#"><!-- page à créer -->Mentions légales</a></li>
+        </ul>
+      </div>
+      <p class="pied__mentions">La Première est un lieu porté par l'association Acte Premier. Identité visuelle&nbsp;: Tristan Albert.</p>
+    </footer>
 </body>
 </html>
