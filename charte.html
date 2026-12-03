@@ -86,12 +86,19 @@
       </div>
       <div class="specimens">
         <div class="specimen"><p class="porte__nom gros" style="font-size:clamp(32px,5vw,56px);min-height:0">Hébergement</p><p class="spec">Nom de pôle&nbsp;: 900, capitales, interligne 1, interlettrage 0. Corps calé sur la largeur de la porte.</p></div>
-        <div class="specimen"><p class="titre">Le lieu</p><p class="spec">Titre de bloc&nbsp;: 900, capitales, interligne 1, de 28 à 72&nbsp;px (6&nbsp;vw).</p></div>
+        <div class="specimen"><p class="titre" style="font-size:var(--t-page)">Agenda</p><p class="spec">Titre de page (h1)&nbsp;: 900, capitales, interligne 1, de 34 à 72&nbsp;px (5&nbsp;vw).</p></div>
+        <div class="specimen"><p class="titre">Le lieu</p><p class="spec">Titre de bloc (h2)&nbsp;: 900, capitales, interligne 1, de 26 à 48&nbsp;px (3,3&nbsp;vw).</p></div>
+        <div class="specimen"><p class="rdv__titre" style="margin:0">Louer un espace</p><p class="spec">Intertitre (h3)&nbsp;: 900, capitales, interligne 1,1, de 20 à 28&nbsp;px (1,9&nbsp;vw).</p></div>
         <div class="specimen"><p class="porte__accroche" style="margin:0">Partager la culture</p><p class="spec">Accroche&nbsp;: 800, interligne 1,15, de 18 à 28&nbsp;px en porte, de 22 à 40&nbsp;px en héros.</p></div>
         <div class="specimen"><p class="chapo">La Première est un lieu de rencontres, de découvertes et d'expériences.</p><p class="spec">Chapô&nbsp;: 600, interligne 1,25, de 20 à 30&nbsp;px.</p></div>
         <div class="specimen"><p>Un espace ouvert où la culture se partage, où l'on prend soin de soi et où l'on trouve le plaisir de se retrouver.</p><p class="spec">Texte courant&nbsp;: 500, 17&nbsp;px, interligne 1,5.</p></div>
         <div class="specimen"><p class="meta">Les prochains rendez-vous</p><p class="spec">Mention&nbsp;: 700, capitales, 14&nbsp;px, interlettrage 0,08&nbsp;em.</p></div>
       </div>
+      <ul class="regles">
+        <li>Échelle de titres&nbsp;: h1 plus grand que tout h2, h2 plus grand que tout h3, à toutes les largeurs. Un seul style par niveau.</li>
+        <li>Promesse de l'accueil (h1)&nbsp;: 800, calée sur la largeur en une ligne à partir de 900&nbsp;px (63&nbsp;px à 1440), de 34 à 44&nbsp;px sur trois lignes en dessous (38&nbsp;px à 360, 42 à 390&nbsp;: la promesse doit rester au-dessus du nom des portes, qui fait 32 à 35&nbsp;px).</li>
+        <li>Les noms géants des portes et des héros sont des enseignes, hors échelle. Le nom d'une porte reste un titre pour les lecteurs d'écran (<code>role="heading"</code>).</li>
+      </ul>
       <p class="gabarit">Aucune variante stylistique OpenType&nbsp;: ces glyphes sont absents du fichier de police.</p>
     </section>
 
@@ -248,7 +255,7 @@
       <h3 class="inter">Porte de l'accueil</h3>
       <div class="trio">
         <article class="porte porte--rose sur-rose">
-          <h4 class="porte__nom gros"><a href="theatre.html">Théâtre</a></h4>
+          <p class="porte__nom gros" role="heading" aria-level="4"><a href="theatre.html">Théâtre</a></p>
           <p class="porte__accroche">Partager la culture</p>
           <p class="porte__phrase">Une salle modulable pour les spectacles, les ateliers et les séminaires d'entreprise.</p>
           <div class="porte__actions">
@@ -258,7 +265,7 @@
           <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
         </article>
         <article class="porte porte--bleu sur-bleu est-focus">
-          <h4 class="porte__nom gros"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></h4>
+          <p class="porte__nom gros" role="heading" aria-level="4"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></p>
           <p class="porte__accroche">Prendre soin de soi</p>
           <p class="porte__phrase">Kinésiologie, sophrologie, coaching professionnel, shiatsu, hypnothérapie&nbsp;: cinq cabinets et une salle d'attente indépendante.</p>
           <div class="porte__actions">
@@ -268,7 +275,7 @@
           <svg class="porte__mono" viewBox="-0.1 8.1 157.8 171.4" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="assets/svg/monogramme-2.svg#mono"/></svg>
         </article>
         <article class="porte porte--vert sur-vert">
-          <h4 class="porte__nom gros"><a href="hebergement.html">Hébergement</a></h4>
+          <p class="porte__nom gros" role="heading" aria-level="4"><a href="hebergement.html">Hébergement</a></p>
           <p class="porte__accroche">Rester sur place</p>
           <p class="porte__phrase">Un logement meublé de 80&nbsp;m² avec trois chambres, à louer en entier ou à la chambre.</p>
           <div class="porte__actions">
@@ -295,16 +302,16 @@
       </div>
       <ol class="rdvs">
         <li class="rdv" data-pole="theatre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Spectacle</span></p>
             <h4 class="rdv__titre">[Titre]</h4>
           </div>
-          <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
+          <a class="btn btn--creux" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
         </li>
         <li class="rdv" data-pole="lieu">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span><span class="rdv__type">Portes ouvertes</span></p>
             <h4 class="rdv__titre">[Titre]</h4>
           </div>
@@ -314,7 +321,11 @@
       <ul class="regles">
         <li>Cibles&nbsp;: 44&nbsp;px au moins. Boutons de 48&nbsp;px, 44&nbsp;px dans une porte.</li>
         <li>Focus&nbsp;: contour noir de 4&nbsp;px, liseré blanc de 3&nbsp;px.</li>
-        <li>Onglet courant&nbsp;: mot blanc, soulignement de 4&nbsp;px à la couleur du pôle. Aucun onglet courant sur l'accueil.</li>
+        <li>Un seul bouton plein par vue&nbsp;: l'action principale. Actions de ligne, «&nbsp;voir plus&nbsp;» et entrées égales&nbsp;: contour ou lien, contour blanc sur fond noir.</li>
+        <li>Exception assumée&nbsp;: au premier écran de l'accueil, les trois portes gardent chacune leur bouton plein. Le client ne veut aucune hiérarchie entre les pôles, et le test des 5&nbsp;secondes a trouvé les trois tâches sans hésiter.</li>
+        <li>Onglet courant&nbsp;: mot blanc, soulignement de 4&nbsp;px à la couleur du pôle. Aucun onglet courant sur l'accueil&nbsp;: le logo y porte <code>aria-current="page"</code>.</li>
+        <li>Sous 1100&nbsp;px, «&nbsp;Espace bien-être&nbsp;» s'abrège en «&nbsp;Bien-être&nbsp;» dans les onglets et le filtre de l'agenda, nulle part ailleurs. Le nom complet reste lu par les lecteurs d'écran.</li>
+        <li>Ligne de rendez-vous&nbsp;: la date en tête, en graisse 900. Sous 800&nbsp;px, le filtre tient sur une ligne, sans monogramme.</li>
         <li>Le pôle se lit trois fois&nbsp;: le mot, la forme du monogramme, la lisière de couleur.</li>
         <li>Sans JavaScript&nbsp;: tout fonctionne, filtre de l'agenda compris.</li>
       </ul>
@@ -345,14 +356,14 @@
         <thead><tr><th scope="col">Élément</th><th scope="col">Maximum</th></tr></thead>
         <tbody>
           <tr><th scope="row">Titre de bloc</th><td>4 mots, 1 ligne à 390&nbsp;px</td></tr>
-          <tr><th scope="row">Promesse de l'accueil</th><td>2 lignes à 390&nbsp;px</td></tr>
+          <tr><th scope="row">Promesse de l'accueil</th><td>1 ligne à partir de 900&nbsp;px, 3 lignes à 390&nbsp;px</td></tr>
           <tr><th scope="row">Nom de pôle</th><td>2 lignes, un mot par ligne&nbsp;; 1 ligne sous 900&nbsp;px</td></tr>
           <tr><th scope="row">Accroche de pôle</th><td>6 mots, 1 ligne à 390&nbsp;px</td></tr>
           <tr><th scope="row">Phrase de porte</th><td>20 mots</td></tr>
           <tr><th scope="row">Paragraphe</th><td>40 mots</td></tr>
           <tr><th scope="row">Bouton</th><td>2 mots, 19 caractères</td></tr>
           <tr><th scope="row">Liste de faits</th><td>5 éléments de 8 mots</td></tr>
-          <tr><th scope="row">Premier écran</th><td>90 mots à 1440&nbsp;px, 50 à 390&nbsp;px</td></tr>
+          <tr><th scope="row">Premier écran</th><td>90 mots à 1440&nbsp;px, 50 à 390&nbsp;px, hors lignes de rendez-vous de l'agenda</td></tr>
         </tbody>
       </table></div>
       <ul class="regles">
@@ -440,8 +451,8 @@
         <p>Ouverture prévue en septembre 2027.</p>
       </div>
       <div>
-        <h2>Les activités</h2>
-        <ul>
+        <p class="pied__titre" id="pied-activites">Les activités</p>
+        <ul aria-labelledby="pied-activites">
           <li><a href="theatre.html">Théâtre</a></li>
           <li><a href="bien-etre.html">Espace bien-être</a></li>
           <li><a href="hebergement.html">Hébergement</a></li>
@@ -449,8 +460,8 @@
         </ul>
       </div>
       <div>
-        <h2>Pratique</h2>
-        <ul>
+        <p class="pied__titre" id="pied-pratique">Pratique</p>
+        <ul aria-labelledby="pied-pratique">
           <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
           <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
           <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>

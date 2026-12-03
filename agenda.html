@@ -42,67 +42,67 @@
         <legend class="sr">Afficher les rendez-vous</legend>
         <label><input class="sr" type="radio" name="pole" value="tout" checked><span>Tout</span></label>
         <label><input class="sr" type="radio" name="pole" value="theatre"><span><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span></label>
-        <label><input class="sr" type="radio" name="pole" value="bien-etre"><span><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span></label>
+        <label><input class="sr" type="radio" name="pole" value="bien-etre"><span><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg><span class="l-opt">Espace </span>bien-être</span></label>
         <label><input class="sr" type="radio" name="pole" value="hebergement"><span><svg class="mono m-vert" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Hébergement</span></label>
       </fieldset>
       <p class="agenda__compte" role="status"></p>
 
       <ol class="rdvs">
         <li class="rdv" data-pole="theatre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Spectacle</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
-          <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
+          <a class="btn btn--creux" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, premier emplacement</span></a>
         </li>
         <li class="rdv" data-pole="bien-etre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span><span class="rdv__type">Atelier, [Pratique]</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
           <a class="btn btn--creux" href="#"><!-- inscription à brancher -->S'inscrire<span class="sr"> [Titre], atelier de [Pratique], premier emplacement</span></a>
         </li>
         <li class="rdv" data-pole="lieu">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span><span class="rdv__type">Portes ouvertes</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
           <a class="btn btn--creux" href="#"><!-- page du rendez-vous à créer -->Détails<span class="sr"> [Titre], portes ouvertes</span></a>
         </li>
         <li class="rdv" data-pole="theatre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Atelier</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
           <a class="btn btn--creux" href="#"><!-- inscription à brancher -->S'inscrire<span class="sr"> [Titre], atelier de théâtre</span></a>
         </li>
         <li class="rdv" data-pole="theatre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-rose" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Théâtre</span><span class="rdv__type">Spectacle</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
-          <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, second emplacement</span></a>
+          <a class="btn btn--creux" href="#"><!-- billetterie Lagrange à brancher -->Réserver<span class="sr"> [Titre], spectacle, second emplacement</span></a>
         </li>
         <li class="rdv" data-pole="bien-etre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span><span class="rdv__type">Atelier, [Pratique]</span></p>
             <h2 class="rdv__titre">[Titre]</h2>
           </div>
           <a class="btn btn--creux" href="#"><!-- inscription à brancher -->S'inscrire<span class="sr"> [Titre], atelier de [Pratique], second emplacement</span></a>
         </li>
         <li class="rdv rdv--vide" data-pole="hebergement">
-          <p class="meta">Toute l'année</p>
-          <div>
+          <p class="rdv__date">Toute l'année</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-vert" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Hébergement</span><span class="rdv__type">Séjour</span></p>
             <p>Le logement n'a pas de dates d'agenda&nbsp;: il se réserve pour un séjour.</p>
           </div>
-          <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
+          <a class="btn btn--creux" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
         </li>
       </ol>
       <p class="gabarit">Emplacements de démonstration&nbsp;: aucun rendez-vous n'est encore annoncé. Les types (spectacle, atelier, portes ouvertes) sont des exemples de gabarit.</p>
@@ -116,8 +116,8 @@
         <p>Ouverture prévue en septembre 2027.</p>
       </div>
       <div>
-        <h2>Les activités</h2>
-        <ul>
+        <p class="pied__titre" id="pied-activites">Les activités</p>
+        <ul aria-labelledby="pied-activites">
           <li><a href="theatre.html">Théâtre</a></li>
           <li><a href="bien-etre.html">Espace bien-être</a></li>
           <li><a href="hebergement.html">Hébergement</a></li>
@@ -125,8 +125,8 @@
         </ul>
       </div>
       <div>
-        <h2>Pratique</h2>
-        <ul>
+        <p class="pied__titre" id="pied-pratique">Pratique</p>
+        <ul aria-labelledby="pied-pratique">
           <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
           <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
           <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>

@@ -41,6 +41,14 @@
      elle cale le corps des trois noms de porte. À recalculer si un nom change. */
   --em-porte: 8.28;
 
+  /* Échelle de titres : un style par niveau, h1 > h2 > h3 à toutes les largeurs (règle A3).
+     Les noms géants (portes, héros) sont des enseignes calées sur la largeur, hors échelle. */
+  --t-page: clamp(34px, 5vw, 72px);   /* h1, titre de page */
+  --t-bloc: clamp(26px, 3.3vw, 48px); /* h2, titre de bloc */
+  --t-inter: clamp(20px, 1.9vw, 28px); /* h3, intertitre */
+  /* Largeur en em de la promesse de l'accueil sur une ligne (800, -0,02 em, + 1 %) : 20,853 mesuré */
+  --em-promesse: 21.1;
+
   --dom: var(--blanc); /* page commune : pas de dominante */
 }
 /* Page de pôle : une dominante, et la forme du pôle colorée dans le monogramme de l'en-tête */
@@ -60,7 +68,7 @@ body {
 }
 h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3, .porte__nom { text-wrap: balance; }
 p, li { text-wrap: pretty; }
 a { color: inherit; }
 :focus-visible, .est-focus { outline: 4px solid var(--noir); outline-offset: 3px; box-shadow: 0 0 0 3px var(--blanc); }
@@ -88,6 +96,9 @@ a { color: inherit; }
 .btn--blanc:hover, .btn--blanc.est-survol { background: var(--noir); color: var(--blanc); }
 .lien { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
 .lien:hover, .lien.est-survol { text-decoration-thickness: 5px; }
+/* Contour sur fond noir : blanc sur noir, inversion au survol */
+.section--noir .btn--creux { color: var(--blanc); border-color: var(--blanc); }
+.section--noir .btn--creux:hover, .section--noir .btn--creux.est-survol { background: var(--blanc); color: var(--noir); }
 
 /* ---------- Monogramme officiel ---------- */
 /* Jamais déformé ni redessiné. Encrage 1 jusqu'à 64 px de haut, encrage 2 à partir de 100 px.
@@ -125,7 +136,9 @@ a { color: inherit; }
 /* Onglet courant : mot blanc, filet de la couleur de la page (blanc sur une page commune) */
 .nav a[aria-current] { border-bottom-color: var(--dom); }
 .l-opt { margin-right: .35em; } /* le lien est un conteneur flex : l'espace du texte y est perdue */
-@media (max-width: 1099px) { .l-opt { display: none; } }
+/* Sous 1100 px, « Espace bien-être » s'abrège en « Bien-être » (onglets, filtre de l'agenda) :
+   « Espace » est masqué à l'œil, pas aux lecteurs d'écran */
+@media (max-width: 1099px) { .l-opt { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
 @media (max-width: 959px) {
   .entete { gap: var(--s2); }
   .logo { letter-spacing: .06em; font-size: 14px; }
@@ -137,12 +150,11 @@ a { color: inherit; }
 
 /* ---------- Accueil : une promesse commune, trois portes de même rang ---------- */
 .seuil { display: grid; grid-template-rows: auto 1fr; min-height: calc(100svh - var(--entete)); }
-.seuil__tete {
-  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px var(--s3);
-  padding: 18px var(--marge); background: var(--blanc); border-bottom: var(--filet) solid var(--noir);
-}
-.seuil__tete h1 { font-size: clamp(22px, 2.5vw, 36px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; }
-.seuil__tete p { font-size: 14px; font-weight: 700; }
+.seuil__tete { container-type: inline-size; padding: 14px var(--marge) 16px; background: var(--blanc); border-bottom: var(--filet) solid var(--noir); }
+/* Promesse : le h1 de l'accueil, plus grand que tout autre titre de la page. À partir de 900 px il est calé
+   sur la largeur, en une ligne ; en dessous, trois lignes. */
+.seuil__tete h1 { font-size: calc(100cqw / var(--em-promesse)); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
+.seuil__tete p { margin-top: 6px; font-size: 14px; font-weight: 700; }
 
 .trio { display: grid; grid-template-columns: var(--a, 1fr) var(--b, 1fr) var(--c, 1fr); background: var(--noir); transition: grid-template-columns var(--duree) var(--elastique); }
 .trio--duo { grid-template-columns: 1fr 1fr; border-top: var(--filet) solid var(--noir); }
@@ -191,8 +203,9 @@ a { color: inherit; }
 /* Sous 900 px : trois tiroirs de même hauteur. Le nom tient sur une ligne, calé sur le plus long des trois
    (« ESPACE BIEN-ÊTRE », 10,37 em) ; la phrase et l'action secondaire tombent : la porte entière mène au pôle. */
 @media (max-width: 899px) {
-  .seuil__tete { padding: 12px 16px; }
-  .seuil__tete p { font-size: 13px; }
+  .seuil__tete { padding: 6px 16px 8px; }
+  .seuil__tete h1 { font-size: clamp(34px, calc(100cqw / 8.6), 44px); line-height: 1.05; } /* relevé par Michel : à 37 px contre 35 px pour les noms de porte, la promesse ne dominait plus (elle est en bas de casse, les portes en capitales) */
+  .seuil__tete p { margin-top: 4px; font-size: 13px; }
   .trio, .trio--duo { grid-template-columns: none; grid-auto-rows: 1fr; }
   .porte { --pad: 16px; --em-porte: 10.37; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto 1fr; column-gap: var(--s2); padding: 12px var(--pad); }
   .porte + .porte { border-left: 0; border-top: var(--filet) solid var(--noir); }
@@ -246,7 +259,8 @@ a { color: inherit; }
 .section--noir { background: var(--noir); color: var(--blanc); }
 .section--dom { background: var(--dom); }
 .bloc__tete { display: flex; flex-direction: column; gap: 10px; margin-bottom: var(--s4); padding-bottom: var(--s2); border-bottom: var(--filet) solid currentColor; }
-.titre { font-size: clamp(28px, 6vw, 72px); font-weight: 900; text-transform: uppercase; line-height: 1; letter-spacing: 0; }
+.titre { font-size: var(--t-bloc); font-weight: 900; text-transform: uppercase; line-height: 1; letter-spacing: 0; }
+h1.titre { font-size: var(--t-page); }
 .bloc__suite { margin-top: var(--s3); }
 .chapo { font-size: clamp(20px, 2.4vw, 30px); font-weight: 600; line-height: 1.25; max-width: 28em; }
 .gabarit { font-weight: 600; font-size: 15px; margin-top: var(--s3); border-left: var(--filet) solid currentColor; padding-left: 12px; max-width: 40em; }
@@ -261,14 +275,15 @@ a { color: inherit; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
 .faits + .duo { margin-top: var(--s5); }
 .entree { border-top: var(--filet) solid currentColor; padding-top: var(--s2); }
-.entree h3 { font-size: 22px; font-weight: 800; text-transform: uppercase; line-height: 1.2; }
+/* Intertitres (h3) : un seul style */
+.rdv__titre, .entree h3, .pro__texte h3, .praticien h3 { font-size: var(--t-inter); font-weight: 900; text-transform: uppercase; line-height: 1.1; overflow-wrap: anywhere; }
 .entree p { margin: 8px 0 var(--s2); max-width: 26em; }
 
 /* ---------- Rendez-vous : une ligne, quel que soit le pôle ---------- */
 /* Le pôle se lit trois fois : le mot, la forme du monogramme, la couleur de la lisière. Jamais la couleur seule. */
 .rdvs { border-top: var(--filet) solid var(--noir); }
 .rdv {
-  display: grid; grid-template-columns: 9rem minmax(0, 1fr) auto; align-items: center; gap: var(--s3);
+  display: grid; grid-template-columns: 10rem minmax(0, 1fr) auto; align-items: center; gap: var(--s3);
   padding: var(--s2) var(--s2) var(--s2) var(--s3);
   border-bottom: var(--filet) solid var(--noir); border-left: 16px solid var(--noir); background: var(--blanc);
 }
@@ -276,12 +291,14 @@ a { color: inherit; }
 .rdv[data-pole="bien-etre"] { border-left-color: var(--bleu); }
 .rdv[data-pole="hebergement"] { border-left-color: var(--vert); }
 .rdv[data-pole="lieu"] { border-image: linear-gradient(var(--rose) 0 33.3%, var(--bleu) 33.3% 66.6%, var(--vert) 66.6%) 1 / 0 0 0 16px; border-bottom: 0; box-shadow: 0 var(--filet) 0 var(--noir); margin-bottom: var(--filet); }
+/* La date est l'information clé d'un agenda : en tête de ligne, en graisse 900 */
+.rdv__date { font-size: clamp(18px, 1.6vw, 22px); font-weight: 900; line-height: 1.15; }
 .rdv__marque { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 .etiquette { display: inline-flex; align-items: center; gap: 8px; min-height: 30px; padding: 3px 10px 3px 7px; background: var(--noir); color: var(--blanc); font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
 .rdv__type { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
-.rdv__titre { margin-top: 6px; font-size: clamp(20px, 2.6vw, 34px); font-weight: 900; text-transform: uppercase; line-height: 1.05; overflow-wrap: anywhere; }
+.rdv__titre { margin-top: 6px; overflow-wrap: anywhere; }
 .rdv--vide { display: none; }
-.rdv--vide p:not(.meta, .rdv__marque) { margin-top: 6px; font-weight: 600; }
+.rdv--vide .rdv__corps > p:not(.rdv__marque) { margin-top: 6px; font-weight: 600; }
 
 /* ---------- Agenda : filtre en boutons radio natifs et :has(), sans JavaScript ---------- */
 .agenda__tete { padding: var(--s5) var(--marge) var(--s3); }
@@ -289,13 +306,14 @@ a { color: inherit; }
 .agenda { padding: 0 var(--marge) var(--s6); }
 .filtre { border: 0; margin-bottom: var(--s3); display: flex; flex-wrap: wrap; gap: 8px; }
 .filtre label { position: relative; display: block; cursor: pointer; }
-.filtre span {
+.filtre label > span {
   display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 16px;
   border: var(--filet) solid var(--noir); background: var(--blanc); color: var(--noir);
   font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap;
 }
+.filtre .l-opt { margin-right: -3px; } /* l'écart de 8 px du libellé fait déjà l'espace entre « Espace » et « bien-être » */
 .filtre input:checked + span, .filtre span.est-choisi { background: var(--noir); color: var(--blanc); }
-.filtre input:focus-visible + span { outline: 4px solid var(--noir); outline-offset: 3px; }
+.filtre input:focus-visible + span { position: relative; z-index: 1; outline: 4px solid var(--noir); outline-offset: 3px; }
 .agenda__compte { margin-bottom: var(--s2); font-size: 14px; font-weight: 700; min-height: 1.5em; }
 /* Un rendez-vous de tout le lieu reste visible dans chaque filtre */
 .agenda:has(input[value="theatre"]:checked) .rdv:not([data-pole="theatre"], [data-pole="lieu"]),
@@ -308,7 +326,6 @@ a { color: inherit; }
 .praticiens { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: var(--filet) solid var(--noir); }
 .praticien { display: flex; flex-direction: column; gap: 6px; padding: var(--s3) var(--s2) var(--s2); min-height: 220px; }
 .praticien + .praticien { border-left: var(--filet) solid var(--noir); }
-.praticien h3 { font-size: 18px; line-height: 1.2; font-weight: 800; }
 .praticien .lien { margin-top: auto; }
 @media (max-width: 1199px) {
   .praticiens { grid-template-columns: 1fr; }
@@ -324,7 +341,7 @@ a { color: inherit; }
 /* ---------- Bloc « Professionnels » et formulaire ---------- */
 .pro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s5); align-items: start; }
 .pro__texte p { max-width: 28em; margin-bottom: var(--s3); }
-.pro__texte h3 { font-size: 22px; font-weight: 800; text-transform: uppercase; line-height: 1.2; margin-bottom: var(--s1); }
+.pro__texte h3 { margin-bottom: var(--s1); }
 .formulaire { display: grid; gap: var(--s2); background: var(--blanc); color: var(--noir); border: var(--filet) solid var(--blanc); padding: var(--s3); }
 .formulaire label { display: grid; gap: 6px; font-weight: 700; font-size: 16px; }
 .formulaire input, .formulaire select, .formulaire textarea { width: 100%; min-width: 0; font: inherit; font-size: 17px; min-height: 48px; padding: 10px 12px; border: 3px solid var(--noir); border-radius: 0; background: var(--blanc); color: var(--noir); }
@@ -337,7 +354,7 @@ a { color: inherit; }
    (13 px à 300 px). Les marges du pied (20 px au moins) et celle-ci (24 px) la dépassent. */
 .pied__logo { display: block; width: min(300px, 100%); height: auto; margin-bottom: var(--s3); }
 .pied a { display: inline-flex; align-items: center; min-height: 44px; }
-.pied h2 { font-size: 15px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-bottom: var(--s1); }
+.pied__titre { font-size: 15px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-bottom: var(--s1); }
 .pied__mentions { grid-column: 1 / -1; border-top: var(--filet-fin) solid var(--blanc); padding-top: var(--s2); font-size: 15px; }
 
 /* ---------- Mobile ---------- */
@@ -356,13 +373,27 @@ a { color: inherit; }
   .faits { columns: 1; }
   .faits li { font-size: 18px; }
   .duo, .pro { grid-template-columns: 1fr; gap: var(--s4); }
-  .rdv { grid-template-columns: 1fr; gap: 8px; padding: var(--s2); }
-  .rdv .btn { justify-self: start; }
-  .agenda__tete { padding-top: var(--s4); }
-  .filtre span { padding: 6px 12px; font-size: 13px; }
+  /* Rendez-vous : la date et l'action sur la première ligne, puis le pôle et le titre */
+  .rdv { grid-template: "date action" auto "corps corps" auto / minmax(0, 1fr) auto; gap: 4px 12px; padding: 8px 12px; }
+  .rdv__date { grid-area: date; }
+  .rdv__corps { grid-area: corps; }
+  .rdv .btn { grid-area: action; min-height: 44px; padding: 6px 14px; font-size: 14px; }
+  .rdv__marque { gap: 4px 10px; }
+  .rdv .etiquette { min-height: 26px; padding-block: 2px; }
+  .rdv__titre { margin-top: 4px; }
+  /* Première vue de l'agenda : au moins trois rendez-vous sous le titre et le filtre (390 × 844 et 360 × 740) */
+  .agenda__tete { padding: var(--s2) var(--marge) 12px; }
+  .agenda__tete p { margin-top: 6px; font-size: 16px; line-height: 1.4; }
+  /* Filtre sur une seule ligne : quatre cases jointives, libellés courts, sans monogramme */
+  .filtre { flex-wrap: nowrap; gap: 0; margin-bottom: var(--s1); }
+  .filtre label { flex: 1 1 auto; min-width: 44px; }
+  .filtre label + label { margin-left: calc(-1 * var(--filet)); }
+  .filtre label > span { display: flex; justify-content: center; min-height: 44px; padding: 4px 5px; font-size: 13px; letter-spacing: 0; }
+  .filtre .mono { display: none; }
+  .agenda__compte { margin-bottom: 6px; }
   .pied { grid-template-columns: 1fr; }
 }
-@media (max-width: 399px) { .nav a { font-size: 12px; padding: 0 2px; } }
+@media (max-width: 399px) { .nav a { font-size: 12px; padding: 0 2px; } .filtre label > span { font-size: 12px; padding: 4px 3px; } }
 
 /* ---------- Mouvement réduit : version statique complète ---------- */
 @media (prefers-reduced-motion: reduce) {

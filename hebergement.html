@@ -68,12 +68,12 @@
         <div class="entree">
           <h3>Logement entier</h3>
           <p>Le logement meublé de 80&nbsp;m², avec ses trois chambres.</p>
-          <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner<span class="sr"> dans le logement entier</span></a>
+          <a class="btn btn--creux" href="#"><!-- plateforme de location à brancher -->Séjourner<span class="sr"> dans le logement entier</span></a>
         </div>
         <div class="entree">
           <h3>Chambre individuelle</h3>
           <p>Une des trois chambres du logement.</p>
-          <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner<span class="sr"> dans une chambre individuelle</span></a>
+          <a class="btn btn--creux" href="#"><!-- plateforme de location à brancher -->Séjourner<span class="sr"> dans une chambre individuelle</span></a>
         </div>
       </div>
     </section>
@@ -93,20 +93,20 @@
     </section>
 
     <section aria-labelledby="t-autres">
-      <h2 class="sr" id="t-autres">Les deux autres activités</h2>
+      <h2 class="titre sr" id="t-autres">Les deux autres activités</h2>
       <div class="trio trio--duo">
         <article class="porte porte--rose sur-rose">
-          <h3 class="porte__nom gros"><a href="theatre.html">Théâtre</a></h3>
+          <p class="porte__nom gros" role="heading" aria-level="3"><a href="theatre.html">Théâtre</a></p>
           <p class="porte__accroche">Partager la culture</p>
           <div class="porte__actions">
-            <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
+            <a class="btn btn--creux" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
           </div>
         </article>
         <article class="porte porte--bleu sur-bleu">
-          <h3 class="porte__nom gros"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></h3>
+          <p class="porte__nom gros" role="heading" aria-level="3"><a href="bien-etre.html">Espace <span class="nb">bien-être</span></a></p>
           <p class="porte__accroche">Prendre soin de soi</p>
           <div class="porte__actions">
-            <a class="btn" href="bien-etre.html#coeur">Prendre rendez-vous</a>
+            <a class="btn btn--creux" href="bien-etre.html#coeur">Prendre rendez-vous</a>
           </div>
         </article>
       </div>
@@ -120,8 +120,8 @@
         <p>Ouverture prévue en septembre 2027.</p>
       </div>
       <div>
-        <h2>Les activités</h2>
-        <ul>
+        <p class="pied__titre" id="pied-activites">Les activités</p>
+        <ul aria-labelledby="pied-activites">
           <li><a href="theatre.html">Théâtre</a></li>
           <li><a href="bien-etre.html">Espace bien-être</a></li>
           <li><a href="hebergement.html">Hébergement</a></li>
@@ -129,8 +129,8 @@
         </ul>
       </div>
       <div>
-        <h2>Pratique</h2>
-        <ul>
+        <p class="pied__titre" id="pied-pratique">Pratique</p>
+        <ul aria-labelledby="pied-pratique">
           <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
           <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
           <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>

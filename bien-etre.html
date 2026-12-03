@@ -102,16 +102,16 @@
       </div>
       <ol class="rdvs">
         <li class="rdv" data-pole="bien-etre">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono m-bleu" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Espace bien-être</span><span class="rdv__type">Atelier, [Pratique]</span></p>
             <h3 class="rdv__titre">[Titre]</h3>
           </div>
           <a class="btn btn--creux" href="#"><!-- inscription à brancher -->S'inscrire<span class="sr"> [Titre], atelier de [Pratique], premier emplacement</span></a>
         </li>
         <li class="rdv" data-pole="lieu">
-          <p class="meta">[Date]</p>
-          <div>
+          <p class="rdv__date">[Date]</p>
+          <div class="rdv__corps">
             <p class="rdv__marque"><span class="etiquette"><svg class="mono" viewBox="69 62.8 142 154.4" aria-hidden="true"><use href="assets/svg/monogramme-1.svg#mono"/></svg>Tout le lieu</span><span class="rdv__type">Portes ouvertes</span></p>
             <h3 class="rdv__titre">[Titre]</h3>
           </div>
@@ -119,7 +119,7 @@
         </li>
       </ol>
       <p class="gabarit">Emplacements de démonstration&nbsp;: aucun rendez-vous n'est encore annoncé.</p>
-      <p class="bloc__suite"><a class="btn" href="agenda.html?pole=bien-etre">Tout l'agenda</a></p>
+      <p class="bloc__suite"><a class="lien" href="agenda.html?pole=bien-etre">Tout l'agenda</a></p>
     </section>
 
     <section class="section section--noir" id="pro" aria-labelledby="t-pro">
@@ -147,20 +147,20 @@
     </section>
 
     <section aria-labelledby="t-autres">
-      <h2 class="sr" id="t-autres">Les deux autres activités</h2>
+      <h2 class="titre sr" id="t-autres">Les deux autres activités</h2>
       <div class="trio trio--duo">
         <article class="porte porte--rose sur-rose">
-          <h3 class="porte__nom gros"><a href="theatre.html">Théâtre</a></h3>
+          <p class="porte__nom gros" role="heading" aria-level="3"><a href="theatre.html">Théâtre</a></p>
           <p class="porte__accroche">Partager la culture</p>
           <div class="porte__actions">
-            <a class="btn" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
+            <a class="btn btn--creux" href="#"><!-- billetterie Lagrange à brancher -->Réserver</a>
           </div>
         </article>
         <article class="porte porte--vert sur-vert">
-          <h3 class="porte__nom gros"><a href="hebergement.html">Hébergement</a></h3>
+          <p class="porte__nom gros" role="heading" aria-level="3"><a href="hebergement.html">Hébergement</a></p>
           <p class="porte__accroche">Rester sur place</p>
           <div class="porte__actions">
-            <a class="btn" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
+            <a class="btn btn--creux" href="#"><!-- plateforme de location à brancher -->Séjourner</a>
           </div>
         </article>
       </div>
@@ -174,8 +174,8 @@
         <p>Ouverture prévue en septembre 2027.</p>
       </div>
       <div>
-        <h2>Les activités</h2>
-        <ul>
+        <p class="pied__titre" id="pied-activites">Les activités</p>
+        <ul aria-labelledby="pied-activites">
           <li><a href="theatre.html">Théâtre</a></li>
           <li><a href="bien-etre.html">Espace bien-être</a></li>
           <li><a href="hebergement.html">Hébergement</a></li>
@@ -183,8 +183,8 @@
         </ul>
       </div>
       <div>
-        <h2>Pratique</h2>
-        <ul>
+        <p class="pied__titre" id="pied-pratique">Pratique</p>
+        <ul aria-labelledby="pied-pratique">
           <li><a href="#"><!-- billetterie Lagrange à brancher -->Billetterie</a></li>
           <li><a href="#"><!-- formulaire de demande à créer -->Louer un espace</a></li>
           <li><a href="#"><!-- adhésion à brancher -->Adhérer</a></li>
