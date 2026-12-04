@@ -4,9 +4,17 @@ code { font: inherit; font-weight: 700; }
 .inter { margin: var(--s4) 0 var(--s2); font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .bloc__tete + .inter { margin-top: 0; }
 
+/* Règle des filets (voir style.css) : un contenu réglé s'accroche au filet de la tête, sans filet d'ouverture */
+.bloc__tete:has(+ :is(.regles, .nuancier, .specimens, .planche-mono, .volets)) { margin-bottom: 0; }
+.bloc__tete + :is(.nuancier, .planche-mono), .bloc__tete + .specimens > :first-child, .bloc__tete + .volets > .fiche { border-top: 0; }
+.bloc__tete + .planche-mono > :first-child { border-top: 0 !important; }
+
+/* Règles : des filets de séparation seulement, ni ouverture ni fermeture (la liste suit souvent un cadre) */
 .regles { max-width: 60em; }
-.regles li { padding: 12px 0; border-top: var(--filet-fin) solid currentColor; }
+.regles li { padding: 12px 0; }
+.regles li + li { border-top: var(--filet-fin) solid currentColor; }
 * + .regles { margin-top: var(--s3); }
+.bloc__tete + .regles { margin-top: 0; }
 
 .nuancier { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: var(--filet) solid var(--noir); }
 .nuancier li { display: flex; flex-direction: column; gap: 2px; min-height: 150px; padding: var(--s2); font-size: 14px; font-weight: 600; }
@@ -49,8 +57,9 @@ code { font: inherit; font-weight: 700; }
 .etats { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); padding: var(--s2) 0; }
 .etats--noir { background: var(--noir); color: var(--blanc); padding: var(--s2); }
 .etats .filtre { margin: 0; }
-.section > .trio { border: var(--filet) solid var(--noir); }
-.section > .trio .porte { min-height: 520px; }
+/* Accordéon de l'accueil sur la planche : hauteur fixe, état figé (pas de script), sous les autres blocs */
+.portes--planche { height: 600px; min-height: 0; z-index: 0; border: var(--filet) solid var(--noir); }
+.gabarit + .portes--planche { margin-top: var(--s4); }
 
 .defile { overflow-x: auto; }
 .table { width: 100%; border-collapse: collapse; font-size: 16px; }
@@ -65,7 +74,6 @@ code { font: inherit; font-weight: 700; }
   .planche-mono figure { min-height: 240px; border-left: 0 !important; border-top: var(--filet) solid var(--noir); }
   .volets { grid-template-columns: 1fr; }
   .specimen { grid-template-columns: 1fr; gap: var(--s1); }
-  .section > .trio .porte { min-height: 0; }
-  .section > .trio { margin-inline: calc(-1 * var(--marge)); border-inline: 0; } /* pleine largeur, comme sur l'accueil */
+  .portes--planche { margin-inline: calc(-1 * var(--marge)); border-inline: 0; } /* pleine largeur, comme sur l'accueil */
   .table th { white-space: normal; }
 }

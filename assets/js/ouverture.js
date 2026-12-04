@@ -1,12 +1,13 @@
-// Ouverture du rideau sur le héros de la page Théâtre : une seule fois par session.
+// Ouverture du rideau, une seule fois par session, sur la première page vue qui en porte un (<html data-ouverture>) :
+// la bande rose de l'accueil (un pan) ou le héros de la page Théâtre (deux pans).
 //
-// Script classique, chargé dans <head> sans « defer » : il doit poser ses classes avant la première image,
-// sinon le visiteur verrait le héros ouvert, puis le rideau se refermer d'un coup pour se rouvrir.
-// Intégration Next.js : même code, en script en ligne dans le <head> du layout (page Théâtre).
+// Script classique, chargé dans <head> AVANT les modules et sans « defer » : il doit poser ses classes avant la
+// première image, sinon le visiteur verrait la porte ouverte, puis le rideau se refermer d'un coup pour se rouvrir.
+// Intégration Next.js : même code, en script en ligne dans le <head> du layout racine.
 //
 // Le rideau lui-même est en CSS (style.css, « Le rideau »). Ici on ne fait que :
-//   1. retenir que la session a déjà vu l'ouverture (sessionStorage) ;
-//   2. tenir les deux pans fermés le temps d'une image, puis les lâcher : la transition CSS les ouvre.
+//   1. retenir que la session a déjà vu l'ouverture (sessionStorage), quelle que soit la page d'arrivée ;
+//   2. tenir le rideau fermé le temps d'une image, puis le lâcher : la transition CSS l'ouvre.
 // Sans ce script, en mouvement réduit ou si le stockage est refusé : état final, aucune séquence.
 // Démonstration : ajouter ?ouverture à l'adresse pour la rejouer.
 (function () {
@@ -33,6 +34,8 @@
   var lever = function () {
     setTimeout(function () {
       racine.classList.remove('rideau-ferme');
+      // Fin de séquence par minuterie plutôt que par transitionend : si le visiteur a déjà choisi
+      // une autre bande, aucune transition ne se termine et la classe resterait posée.
       setTimeout(function () { racine.classList.remove('rideau-entree'); }, DUREE + 100);
     }, ATTENTE);
   };
